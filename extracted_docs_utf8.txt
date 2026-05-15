@@ -1,0 +1,396 @@
+FILE: 2026_SUPD_TestDesign - 20260508_withoutcomments.docx
+1: Project Plan: Randomized Comparison of two SUPD Outreach Strategies
+2: ≡ƒÄ» Primary Objective
+3: To determine the more effective strategy for closing Statin Use in Persons with Diabetes (SUPD) gaps by conducting a randomized comparison between two outreach models:
+4: Outreach Model
+5: Description
+6: Provider-Only (Current Approach)
+7: Direct outreach to healthcare providers via calls and faxes.
+8: Member-First (New Approach)
+9: Initial outreach to members, followed by engagement with their providers.
+10: Please note: this study compares two bundled interventions. The analysis will determine which overall strategy is more effective but will not be able to isolate the impact of any single component within that strategy
+11: ≡ƒæÑ Study Population
+12: Criteria
+13: Details
+14: Eligibility
+15: Members with at least two fills of diabetes medication (see complete SUPD measure definition below) who are not on a Statin. This will be determined on a rolling, weekly basis. Exclude members attributed to Atrius and Reliant since these Provider Groups have access to MyMeds and are incentivized to close SUPD gaps (new collaboration this year). Exclude members on Do Not Call list and BCBSMA Employees.
+16: Plan Type
+17: HMO and PPO. If there are members who show up as both HMO and PPO in the opportunity files, we will use our latest enrollment data to determine which plan type they are in.
+18: 2026 Projected Size
+19: In 2025, there were approximately 6,500 PPO members and 1,300 HMO members eligible for SUPD measure, for a total of roughly 7,800. A large proportion of these members are compliant on their own; we are targeting non-compliant members. The target sample size for the 2026 study is ~1,000 members.
+20: ΓÜÖ∩╕Å Study Design & Methodology
+21: Aspect
+22: Description
+23: Randomization Cadence
+24: One large batch at the beginning and then weekly thereafter. All newly eligible SUPD members will be randomized into one of two groups, stratified by HMO/PPO.
+25: Data Source for Identification
+26: The MyMeds ΓÇ£Opportunity File,ΓÇ¥ which is available from a SFTP server for downloads on Monday.
+27: Intervention Groups
+28: Group A (NEW Treatment)
+29: Group B (Comparison/Status Quo)
+30: Metaphor!
+31: Tripod (Member, Provider, and BCBSMA)
+32: 2-legged stool (Provider and BCBSMA only)
+33: Target audience
+34: Member-first, then provider
+35: Provider-only
+36: Inputs
+37: Staff:┬áPharmacists
+38: Tracking System:┬áMHK
+39: Materials:┬áNew member script, new fax template [both developed in consultation with Nudge Unit]
+40: Prior fill information: Pharmacists will contact the member's PCP or endocrinologist, prioritizing the provider who has previously prescribed statins
+41: Staff:┬áNon-clinical staff
+42: Tracking System:┬áMyMeds
+43: Materials:┬áStandard provider call script, standard SUPD fax
+44: Prior fill information: Pharmacists will contact the member's PCP or endocrinologist, prioritizing the provider who has previously prescribed statins
+45: Activities
+46: 1. Pharmacist calls the┬ámember┬á(up to 2 attempts).
+47: 2. If member is reached, discuss SUPD and offer to call their provider.
+48: The Pharmacist will call the provider (without member on phone) and ask them to add a note to the memberΓÇÖs file for the provider to cover SUPD at the memberΓÇÖs next visit).
+49: The pharmacist wonΓÇÖt necessarily follow-up with member after calling provider (unless the member asks for FU specifically).
+50: 3. If member is not reached, call the┬áprovider's┬áoffice.
+51: 4. If the provider's office is not reached by phone, send a fax.
+52: 5. Track all outreach in the MHK system.
+53: Note from MCP: The only reason why Pharmacists wouldnΓÇÖt call the provider is if the member reported bad side effects. There is no SUPD exclusion for statin intolerance.
+54: 1. Non-clinical staff call the┬áprovider's┬áoffice (up to 2 attempts).
+55: 2. If the call is successful, a Medical Assistant reviews the patient's chart and makes a note the patient needs to be put on Statin.
+56: 3. If the office is not reached by phone (or if requested), send a single fax.
+57: 4. No follow-up calls are made after the fax is sent.
+58: 5. Track call dispositions in MyMeds.
+59: Shared Activities
+60: Providers for members in both groups receive monthly Evio EHR messages regarding open SUPD gaps. A message is sent when a gap is first identified and again on the morning of a scheduled appointment, up to a maximum of two messages per member.
+61: Members in both groups may receive calls from MCP about other (non-SUPD) medication adherence gaps.
+62: Outputs
+63: # of members attempted, reached, and engaged.
+64: # of providers contacted by phone.
+65: # of faxes sent.
+66: Data on attempt, reach, engagement, and refusal rates for members.
+67: # of provider offices attempted, reached, and engaged.
+68: # of faxes sent.
+69: Data on attempt, reach, engagement, and refusal rates for providers.
+70: Short-Term Outcomes
+71: Increased member awareness and engagement in their care. (not measurable)
+72: Providers receive member-informed requests for care coordination. (not measurable)
+73: Pharmacist has substantive conversations with members and/or providers. (not measurable)
+74: Provider office staff are alerted to the member's SUPD gap. (not measurable)
+75: Medical Assistant reviews the patient chart and makes a note to follow up with the member. (not measurable)
+76: Intermediate Outcomes
+77: Provider and member discuss statin therapy. (not measurable)
+78: Provider prescribes a statin medication. (not measurable)
+79: Member fills the statin prescription.
+80: Provider reviews the patient chart and/or fax. (not measurable)
+81: Provider prescribes a statin medication. (not measurable)
+82: Member fills the statin prescription.
+83: Long-Term Outcome (Primary)
+84: Closure of the SUPD (Statin Use in Persons with Diabetes) gap.
+85: Member Experience on the following Mock CAHPs domains: Care Coordination, Getting Needed Drugs, Rating of Health Plan, Rating of Drug Plan
+86: Closure of the SUPD (Statin Use in Persons with Diabetes) gap.
+87: Member Experience on the following Mock CAHPs domains: Care Coordination, Getting Needed Drugs, Rating of Health Plan, Rating of Drug Plan
+88: Unintended Consequences / Additional Metrics
+89: (likely measured qualitatively)
+90: Member Anxiety/Confusion:┬áMeasure member-reported confusion or concern from the outreach.
+91: Provider Abrasion:┬áTrack provider complaints about redundant communication (from both member and plan).
+92: Increased Pharmacist Workload:┬áMonitor time spent per case.
+93: Member Opt-Outs:┬áTrack the rate at which members request to be removed from future communications.
+94: Provider Burnout ("Fax Fatigue"):┬áMeasure fax opt-out rates or feedback from provider offices.
+95: Member Disengagement:┬áLikely wonΓÇÖt pursue this, but could survey members to see if they feel left out of their care decisions
+96: Potential for crossovers (i.e. exposure to the other treatment condition)
+97: How often will MCP outreach members about med adherence gaps, and subsequently talk about SUPD? Currently, MCP Pharmacists only talk to the members about med adherence gaps (and not SUPD). So restricting the conversation to med adherence only will not be out of the ordinary. There is minimal overlap with the medication adherence program for diabetes, as a high rate of adherence is common, particularly early in the year.  [Follow-up for MCP: Can we track if SUPD is discussed with member during a med adherence call?]
+98: List creation
+99: A list of members will be loaded into MHK for outreach and tracking.
+100: A file will be created for provider outreach; call dispositions will be tracked in MyMeds.
+101: ≡ƒôê Outcome Measurement
+102: The primary outcome will be the closure of the SUPD gap by yearΓÇÖs end.
+103: Data source: Acumen
+104: Statistical Power: With 80% power, alpha=0.20, and a baseline SUPD gap closure rate of 0.24 (estimated from Acumen data; gap closure rate by end of year for non-compliant members in April 2025), we can detect a 6-percentage point lift in SUPD gap closures with ~500 members per arm (~1000 members total).
+105: Effect Size (pp)
+106: alpha
+107: power
+108: N per group
+109: Total N
+110: 1
+111: 0.2
+112: 0.8
+113: 17,127
+114: 34,254
+115: 2
+116: 0.2
+117: 0.8
+118: 4,336
+119: 8,672
+120: 3
+121: 0.2
+122: 0.8
+123: 1,951
+124: 3,902
+125: 4
+126: 0.2
+127: 0.8
+128: 1,110
+129: 2,220
+130: 5
+131: 0.2
+132: 0.8
+133: 719
+134: 1,438
+135: 6
+136: 0.2
+137: 0.8
+138: 504
+139: 1,008
+140: 7
+141: 0.2
+142: 0.8
+143: 375
+144: 750
+145: 8
+146: 0.2
+147: 0.8
+148: 290
+149: 580
+150: 9
+151: 0.2
+152: 0.8
+153: 231
+154: 462
+155: 10
+156: 0.2
+157: 0.8
+158: 189
+159: 378
+160: ≡ƒôè Leading Indicators
+161: To assess the operational performance of each outreach arm, the following leading indicators will be tracked for both Group A (i.e., Member-first) and Group B (Provider Only). Because the outreach types are distinct and tracked in different systems, these measures will be used for understanding the context of implementation, not for direct comparison.
+162: Indicator
+163: Definition
+164: Attempt Rate
+165: The percentage of the targeted group for which at least one outreach call was attempted.
+166: Reach Rate
+167: Of those attempted, the percentage of members or provider offices that were successfully contacted (i.e., a live person was spoken to).
+168: Engagement Rate
+169: Of those reached, the percentage that resulted in a substantive conversation about the member's care or SUPD gap.
+170: Refusal Rate
+171: The percentage of reached members or providers who explicitly declined to discuss the issue or participate in the intervention.
+172: Faxes sent
+173: Proportion of members who had a fax sent to their ProviderΓÇÖs office.
+174: Med Adherence Outreach
+175: The percentage of members in each group who received MCP outreach about medication adherence.
+176: Removed from denominator
+177: The number and percentage of SUPD members removed from the denominator for qualifying exclusions.
+178: Impact Estimation Strategy
+179: To evaluate the effectiveness of the two outreach strategies, the primary analysis will adhere to an┬áintent-to-treat (ITT)┬áprinciple. This means that members will be analyzed based on their initial assignment to either the Member-First (New Approach) or Provider-Only (Current Approach) group, regardless of the level of engagement or whether the intended outreach was completed. The ITT approach provides a pragmatic and conservative estimate of the effect of implementing each strategy in a real-world setting.
+180: Furthermore, given that the Member-First intervention is more resource-intensive, the data from this RCT will be used for a secondary analysis to identify which members are most┬áimpactable. This analysis will explore member characteristics to determine who is most likely to benefit from the new intervention. The insights gained will be crucial for optimizing future outreach, potentially allowing for a more targeted and cost-effective application of the Member-First model.
+181: Γ¥ô Q&A with MCP
+182: Q: Spillover risk: For provider outreach, how often are we calling the same provider about different members?
+183: A: Not oftenΓÇömembers may be in the same practice, but not often do they have the same provider.
+184: ≡ƒÄ» Measure Definition
+185: The SUPD measure is the percentage of Medicare members between the ages of 40 and 75 who have diabetes and are dispensed at least one statin medication during the measurement year.
+186: The goal of this measure is to lower the risk of cardiovascular disease, such as heart attack and stroke, in individuals with diabetes.
+187: Inclusion Criteria
+188: To be included in this measure, a person must meet the following criteria:
+189: Age:┬áBetween 40 and 75 years old.
+190: Diabetes Diagnosis:┬áDispensed at least two prescriptions for a diabetes medication on different dates of service during the measurement year.
+191: Statin Use:┬áDispensed at least one statin medication of any intensity during the measurement year.
+192: Exclusions
+193: Patients with the following conditions are excluded from the SUPD measure:
+194: Condition
+195: Cirrhosis
+196: End-Stage Renal Disease (ESRD)
+197: Myopathy, Myositis, or Rhabdomyolysis
+198: Polycystic Ovary Syndrome (PCOS)
+199: Pre-diabetes
+200: Pregnancy, Lactation, or Fertility Issues
+201: Hospice Care
+202: Timeline:
+203: Ideal Kick offΓÇöMay 4.
+204: Run test as long as we can until Q4 push! (based on volume and other business priorities)
+----------------------------------------
+FILE: SUPD Call Guide.docx
+1: SUPD Call Guide
+2: Purpose: The goal of this call is to share the benefits of statin medications and assess the members willingness to discuss the medication with their provider. At the end of the call, we want members to allow BCBSMA to call their providers and alert them to discuss statins with their patients.
+3: Guide Navigation: This guide is broken out into different member scenarios (1. Member is unaware of statins, 2. Member was on a statin but stopped taking them, and 3. Member is aware of statins but hasnΓÇÖt taken them). For each member scenario, there are potential barrier breakers and pain points to address. Not every barrier breaker will be relevant to each member in the scenario. For each scenario, go to relevant barrier breakers to assess if member agrees or disagrees to try a statin with their provider.
+4: This document may be used in a variety of ways, depending on the preference of the individual making the call.
+5: If caller wants a clear point-to-point map for the conversation, they can follow the Recommended Talk Track.
+6: If caller wants guideposts but prefers a more conversational flow, they can use the Talking Points column.
+7: NOTE: If during the conversation the member clearly does not want a statin/to learn more, go to Next Steps & Wrap Up Not Interested in Statins
+8: Introduction
+9: Goal: Learn about memberΓÇÖs experience with statin to be able to share relevant information that addresses potential barriers
+10: Component
+11: Talking Points
+12: Recommended Talk Track
+13: Go To
+14: Introduction & Discovery
+15: Share Direct Benefits: Share reasons why a statin would benefit the member (helps prevent heart related risks).
+16: Show Identity Fit: Ensure member is aware that this medication is taken by other individuals like them.
+17: Make Member Aware of Gap: Let the member know that they are a good fit, but not currently prescribed.
+18: Learn About Member: Use opportunity to learn more about member situation as necessary, and use information to share relevant information during the call.
+19: IΓÇÖm reaching out because we noticed you are someone who would benefit from being on a statin medication but are not currently prescribed one.
+20: Statins are used often by people with diabetes to help prevent heart related issues.
+21: I wanted to go over this with you, so you have the information you need to decide if you want to speak further about this medication with your provider.
+22: Have you and your provider ever talked about statin medications?
+23: [If unclear of member situation, probe to learn more] IΓÇÖd love to learn more so I can share resources and information that would be most helpful for you. Are you familiar with what statin medications are?
+24: If member does not know about statins, go to Scenario: Unaware of Statins
+25: If member stopped a statin, go to Scenario: Stopped Taking Statins
+26: If member stopped due to side effects, go to Scenario: Aware of Statins but Never Taken One
+27: Unaware of Statins & associated BarriersGOAL: Educate member on statins and see if they agree or disagree to be open to try one.
+28: Address member concerns based on relevant barrier breakers. Proceed to ΓÇ£Next Steps & Wrap UpΓÇ¥ once member concerns are addressed.
+29: Component
+30: Talking Points
+31: Recommended Talk Track
+32: Scenario: Unaware of Statins
+33: IΓÇÖve never heard of a statin.
+34: I donΓÇÖt think I am familiar with statins.
+35: I may have talked to my provider a while ago, but donΓÇÖt remember.
+36: Show Support and Validation: Emphasize the reason for the call is to make sure all members are informed about their care.
+37: Provide Education: Explain statins simply (once-a-day pill for heart protection).
+38: ThatΓÇÖs perfectly fine, and why IΓÇÖm calling, to make sure that you have the information you need.
+39: IΓÇÖm happy to share more about statins with you so you can be prepared to talk to your doctor at your next visit.
+40: Statins are a frequently prescribed pill that helps protect your heart by lowering the risk of issues like heart attacks or strokes.
+41: Many people with diabetes take them as an extra layer of protection for heart.
+42: Do you think youΓÇÖd want to learn more about statins with your provider?
+43: Barrier Breaker: Underestimated Risk
+44: I feel fine, I donΓÇÖt think I need medication.
+45: Shift to a Positive Mindset.┬áShare the ΓÇÿupsidesΓÇÖ of taking a statin with┬ámember.  Explain that statins are preventative and work "behind the scenes."
+46: Statins are a preventative tool for your heart. They work 'behind the scenes' to protect you from future heart risks, like a heart attack or stroke, that you can't feel today.
+47: This extra layer of support helps with prevention.
+48: ItΓÇÖs important to talk with your provider to decide if statins are right for you.
+49: Barrier Breaker: Concerns about Cost
+50: I donΓÇÖt want to pay for another medication
+51: Emphasize as a Covered Benefit: Reassure the member that statins are covered and validate their concern.
+52: Frame it as a Future Benefit: Frame it as an investment in their health to potentially save money down the line.
+53: Because this is such an important medication, most statins are covered for you.
+54: Our covered statins are at $0 copay for up to a 100-day supply at a preferred retail or the CVS Mail Service Pharmacy.
+55: Most standard statins do┬ánot┬árequire prior authorization, making them easy to fill immediately.
+56: This as a way to protect your physical and financial health by preventing the larger costs associated with health risks down the road.
+57: Barrier Breaker: Distrust Nature of Call
+58: My doctor would have discussed this with me, and I trust them.
+59: Why would my insurance company want me to take this medication?
+60: Ensure Autonomy:┬áRemind them that we are proactively calling members to help them┬áassess┬átheir situation (not trying to force them).
+61: Highlight Shared Decision Making: Focus on the collaborative aspect of their care, rather than questioning the medical advice of their provider.
+62: It is great to┬áhear┬áyou are connected to your care and your provider.
+63: You always have options when it comes to your care, and we are here to help share information, so you know your options.
+64: Your provider is the expert on your medical history and the ultimate decision-maker for your care. Our goal is simply to provide you with information so you can have the most productive conversation possible with them."
+65: We want you┬áto have the tools you need to make the decision that is right for you.
+66: Stopped Medication & Associated Barriers GOAL: Learn why member stopped the medication, and see if they are willing to try again, if clinically appropriate
+67: Address member concerns based on relevant barrier breakers. Proceed to ΓÇ£Next Steps & Wrap UpΓÇ¥ once member concerns are addressed.
+68: Component
+69: Talking Points
+70: Recommended Talk Track
+71: Scenario: Stopped Medication
+72: I was on a statin but stopped taking it.
+73: Learn About Member: Use opportunity to learn more about member situation with statins previously.
+74: Thank you for sharing that with me.
+75: ItΓÇÖs good to hear you are connected to your care and familiar with this medication.
+76: Would you be able to share more about your experience with statins?
+77: Barrier Breaker: Stopped due to clinical reasons
+78: If┬ámember┬ápreviously took a statin and was stopped by┬áprescriber┬áfor┬átrue clinical┬áreason┬á(rhabdomyolysis, liver damage, etc.)
+79: Recognize the members situation and confirm it was a clinical decision.
+80: Thank you for sharing that with me.
+81: ItΓÇÖs important for our records to be accurate.  I will make a note that your doctor advised you to stop taking it.
+82: Barrier Breaker: Stopped due to side effects
+83: Focus on Future: Acknowledge┬átheir perspective and reframe the conversation around new options.
+84: Share Relevant Tools: Only share information related to side effects they experienced.
+85: IΓÇÖm sorry to hear you had that experience.
+86: ThatΓÇÖs why we wanted to call today, it can be a lot to navigate through medications and side effects.
+87: You may already know or have tried, but the good news is that there are often ways to manage or eliminate side effects, like trying a different type of statin or a lower dose.
+88: [Share relevant information with member as needed]
+89: Muscle related issue
+90: A different statin could be considered.
+91: Your provider could lower strength or frequency of the statin┬á(3x per week).
+92: There could be interactions with other medications or foods that could be adjusted.
+93: Staying active and exercising has shown to reduce muscle related side effects.
+94: Cognitive issues: A different statin could be considered. This is less common in statins such as pravastatin and rosuvastatin.
+95: ItΓÇÖs important to always talk to your doctor about your care and the medications that are right for you.
+96: Aware of Statin but never taken & Associated barriers
+97: GOAL: Understand why member has reservations and see if the member is willing to try.
+98: Address member concerns based on relevant barrier breakers. Proceed to ΓÇ£Next Steps & Wrap UpΓÇ¥ one member concerns are addressed.
+99: Component
+100: Talking Points
+101: Recommended Talk Track
+102: Scenario: Aware of Statin but Never Taken One
+103: IΓÇÖm familiar with statins, but donΓÇÖt want to start.
+104: IΓÇÖm familiar with statins, but have not started the medication.
+105: Inquire About Specific Concerns: Acknowledge their awareness and learn more.
+106: ItΓÇÖs good to hear you are connected to your care and already familiar with them.
+107: As you know, many people with diabetes take them to prevent heart related risks.
+108: To help provide you with the most useful information, do you have specific concerns with starting a statin?
+109: Barrier Breaker: Concerns About Side Effects
+110: IΓÇÖm worried about side effects with medications.
+111: Provide Reassurance: Reassure the member that side effects are often manageable.
+112: Keep Information Positive but Informative: Avoid over-sharing information that cause member to be fearful (i.e., stay away from ΓÇ£side effects are very commonΓÇ¥).
+113: Before starting any medication, itΓÇÖs good to walk through what that means for side effects.
+114: While they can happen, most people take statins without issues.
+115: If you do experience side effects like, muscle aches, you have many options to adjust your plan, such as switching to a different statin, lowering the dose, or frequency.
+116: [If member wants more specific information]
+117: Muscle related issue: Only 30% of people who try statins experience muscle pain. If it happens, there are ways to manage, reduce or eliminate side effects, such as a different statin or adjusting the strength or frequency. While taking the medication, people have found that physical activity may help protect against muscle pain from statins.
+118: Cognitive issues: Sometimes there are reports of confusion, memory recall and ΓÇÿfuzzyΓÇÖ thinking.  Clinical studies have shown that statin use is not associated with an increased risk of dementia and actually found a reduced risk of dementia and Alzheimer's disease among statin users.
+119: Liver damage: Liver damage is very rare and occurs in less than 1% of statin users. When on a statin, your provider monitors your liver markers to check.
+120: I encourage you to talk to your doctor about what a statin would look like for you. Would you be willing to give statins a try?
+121: Barrier Breaker: Concerned about Long Term Medication Use
+122: I donΓÇÖt want to always have to take a medication.
+123: Normalize Feeling: Normalize the hesitation.
+124: Highlight the Lower Perceived Effort: Frame the pill as low effort for a high pay off reward (takes only a few seconds a day and significantly reduces the risk of life altering events).
+125: Focus on Ease of Use: Link the ΓÇÿburdenΓÇÖ to an existing routine so members think of it less like a medical event.
+126: It is completely normal to be hesitant about starting a new medication.
+127: This is an oral medication, so preventing health risks only takes a few seconds a day. Often people take it when they brush their teeth in the morning to help their routine.
+128: Your doctors know your care and can help you figure out a medication plan that is right for you and your life.
+129: Barrier Breaker: Current LDL Good/ Handling it with Healthy Lifestyle
+130: My LDL numbers are fine, why would I need a statin?
+131: IΓÇÖd rather continue to just diet and exercise
+132: Provide Positive Reinforcement: Let the member know that their current efforts are worthwhile.
+133: Reinforce Benefits: Share similar or new benefits that come with taking a statin.
+134: A healthy lifestyle is huge and important to your health. It seems you are actively taking steps to stay healthy.
+135: Think of a statin as an additional tool that works differently. Because diabetes can increase cardiovascular risk even when LDL numbers look good, guidelines recommend a statin for its protective effects. It works to stabilize plaque in the arteries, which is something diet and exercise alone can't do
+136: Next Steps & Wrap UP
+137: GOAL: Assess member situation and provide the relevant next steps.
+138: Component
+139: Talking Points
+140: Recommended Talk Track
+141: Go To
+142: Assess Member Willingness
+143: Check In With Member: After member concerns are addressed, check to see if member is interested in discussing statins further with their provider.
+144: After what we discussed so far, would you be willing to give statins a try?
+145: If not interested in statins, go to Not Interested in Statin.
+146: If yes, go to Request to Talk to their Provider
+147: Request to Talk to their Provider
+148: Reduce Friction: Shift the ΓÇÿburdenΓÇÖ of ΓÇ£starting the processΓÇ¥ from the member to us.
+149: Highlight Trust & Authority: State we are always in contact with providers to build trust and normalize the process.
+150: Provide Prescriptive Next Step: Rather than leaving it open ended, ask specifically to call the provider to move the members mindset to an action/natural next step.
+151: Discussing a statin is a good conversation and step for you to have with your provider.
+152: We are constantly in contact with providers to help ensure all members have the care plan thatΓÇÖs right for them.
+153: To save you a call and make your next visit with your provider as comprehensive as possible, do I have your permission to call your provider? I can let them know we spoke and that youΓÇÖre interested in discussing a statin that may fit your specific needs.
+154: If yes, go to Tips for Talking with Provider
+155: If no, go to Does NOT Want Us to Call Provider
+156: Not Interested in Statin
+157: For members who do not wish to speak with their provider and/or are overall not interested in statins, reiterate that we respect their decisions and we are here to support them.
+158: I know we talked about a lot of information today.
+159: We always want to make sure you have the information you need to decide on the care that is right for you.
+160: WeΓÇÖre here if you have any questions about what we discussed today.
+161: Document outcome, go to Wrap Up
+162: Does NOT Want Us to Call Their Provider
+163: For members who seem interested in a statin, but do not want us to call their provider, recap the benefits of a statin and that we are here to support them.
+164: No problem. The most important thing is that you feel prepared for your next doctorΓÇÖs visit.
+165: We always want to make sure you have the support and tools you need for your care.
+166: Document outcome, go to Wrap Up
+167: Tips on Conversations with Provider
+168: For members who are interested in tips for speaking with their provider, share high level information about how to prepare for their conversation.
+169: Great! I can call your provider to get that conversation started for you.
+170: In the meantime, I can share some tips to make sure you feel prepared for the conversation.
+171: [If yes]
+172: IΓÇÖll share some reminders for you to write down now and bring to your next visit.
+173: Review your personal risk: Ask your doctor if your labs, history or other factors impact need for statin.
+174: You can ask if there is additional testing to confirm you are a good candidate.
+175: Elevate your concerns: Write down specific questions you have in advance (side effects, dosage).
+176: Elevate your values: You can discuss how this medication aligns with your lifestyle.
+177: Discuss monitoring and next steps: Discuss a plan for next steps and monitoring should you receive a prescription (i.e., how will we monitor my progress/ when should we follow up?).
+178: Follow up if needed: Sometimes we may not think of questions in the moment, be sure to call your providers office to go over your care plan again.
+179: If member does not want tips, go to Wrap Up
+180: Wrap Up
+181: Repeat Any Next Steps: If a member has next steps, repeat those before ending the call.
+182: Resolve Any Questions: Ensure all comments and questions are resolved.
+183: Show Appreciation: Thank member for their time.
+184: [Recap any next steps].
+185: ItΓÇÖs been a pleasure speaking with you today. Before we go, do you have any questions about what we spoke about today?
+186: Thank you for your time and thank you again for choosing BCBSMA. If you have any questions or concerns, you can always call us at the number on our card.
+187: Answer any outstanding questions.
+188: END CALL
+----------------------------------------

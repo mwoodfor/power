@@ -1,0 +1,203 @@
+\documentclass{beamer}
+
+% Custom theme for BCBSMA-inspired business presentation
+% Core accent: BCBSMA Blue (#0033A0)
+% Secondary: Light Blue (#4A90E2)
+% Neutrals: Dark Gray (#333333), Warm Gray (#666666), White (#FFFFFF), Cream (#F9F9F9)
+% Alert: Red (#D0021B)
+% Success: Green (#7ED321)
+% Tertiary: Purple (#9013FE), Orange (#F5A623)
+
+\definecolor{bcbsmaBlue}{HTML}{0033A0}
+\definecolor{lightBlue}{HTML}{4A90E2}
+\definecolor{darkGray}{HTML}{333333}
+\definecolor{warmGray}{HTML}{666666}
+\definecolor{cream}{HTML}{F9F9F9}
+\definecolor{alertRed}{HTML}{D0021B}
+\definecolor{successGreen}{HTML}{7ED321}
+\definecolor{tertiaryPurple}{HTML}{9013FE}
+\definecolor{tertiaryOrange}{HTML}{F5A623}
+
+\usetheme{Madrid} % Base theme for structure, but override heavily
+
+% Override colors
+\setbeamercolor{normal text}{fg=darkGray,bg=white}
+\setbeamercolor{structure}{fg=bcbsmaBlue}
+\setbeamercolor{title}{fg=bcbsmaBlue}
+\setbeamercolor{frametitle}{fg=bcbsmaBlue}
+\setbeamercolor{itemize item}{fg=bcbsmaBlue}
+\setbeamercolor{itemize subitem}{fg=lightBlue}
+\setbeamercolor{alerted text}{fg=alertRed}
+\setbeamercolor{example text}{fg=successGreen}
+
+% Frame title style: left rule
+\setbeamertemplate{frametitle}{
+  \begin{beamercolorbox}[wd=\paperwidth,leftskip=0.5cm,rightskip=0.5cm,sep=0.3cm]{frametitle}
+    \usebeamerfont{frametitle}
+    \insertframetitle
+    \rule{2mm}{1.2\baselineskip} % Left rule
+  \end{beamercolorbox}
+}
+
+% Bullet style: custom circles
+\setbeamertemplate{itemize item}{\tikz\fill[bcbsmaBlue] (0,0) circle (2pt);}
+\setbeamertemplate{itemize subitem}{\tikz\fill[lightBlue] (0,0) circle (1.5pt);}
+
+% Section divider
+\newcommand{\transitionslide}[2]{
+  \begin{frame}[plain]
+    \begin{beamercolorbox}[center,wd=\paperwidth,ht=\paperheight]{structure}
+      \centering
+      \vspace{2cm}
+      {\Huge\bfseries #1}
+      \vspace{0.5cm}
+      {\Large #2}
+    \end{beamercolorbox}
+  \end{frame}
+}
+
+% Fonts
+\usefonttheme{professionalfonts}
+\usepackage{ragged2e} % For ragged right
+\RaggedRight
+
+% Packages
+\usepackage{tikz}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{booktabs}
+
+\title{SUPD Outreach Test: Learning from a Member-First, Pharmacy-Led Intervention}
+\subtitle{BCBSMA | Pharmacy Team + Nudge Unit + Analytics}
+\author{Your Name}
+\institute{BCBSMA}
+\date{May 2026}
+
+\begin{document}
+
+\begin{frame}
+  \titlepage
+\end{frame}
+
+\transitionslide{Why SUPD Matters}{A Key Quality Measure for Payers}
+
+\begin{frame}{SUPD: A Critical STARS Measure for Payers}
+  \begin{itemize}
+    \item \textbf{What is SUPD?} Statin Use in Persons with Diabetes
+    \item \textbf{Why it matters:} Diabetes + statin gap = preventable heart attacks and strokes
+    \item \textbf{Payer impact:} Improves quality scores, reduces costs, enhances member experience
+    \item \textbf{STARS relevance:} Directly ties to Medicare quality ratings
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{SUPD Measure Basics}
+  \begin{itemize}
+    \item \textbf{Eligibility:} Medicare members 40-75 with diabetes (2+ fills), no statin
+    \item \textbf{Exclusions:} Cirrhosis, ESRD, myopathy, pregnancy, hospice
+    \item \textbf{Gap closure:} Member gets statin by year-end
+    \item \textbf{Outcome:} Meaningful for BCBSMA STARS and member health
+  \end{itemize}
+\end{frame}
+
+\transitionslide{Historical Approach}{Provider-Only Outreach}
+
+\begin{frame}{BCBSMA's Current SUPD Outreach}
+  \begin{itemize}
+    \item \textbf{Approach:} Direct calls and faxes to providers
+    \item \textbf{Strengths:} Standard process, existing MyMeds workflow
+    \item \textbf{Limits:} Low member engagement, potential provider abrasion
+  \end{itemize}
+\end{frame}
+
+\transitionslide{New Approach}{Member-First Innovation}
+
+\begin{frame}{Testing a Member-First Model}
+  \begin{itemize}
+    \item \textbf{New model:} Member outreach first, then provider follow-up
+    \item \textbf{If reached:} Discuss SUPD, offer to call provider
+    \item \textbf{If not:} Fallback to provider outreach
+    \item \textbf{Design:} Bundled intervention, not single tactic
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Design of the New Intervention}
+  \begin{itemize}
+    \item \textbf{Member flow:} 2 attempts to reach, discuss statins and next visit
+    \item \textbf{Permission:} Get OK to call provider on member's behalf
+    \item \textbf{Provider follow-up:} Pharmacist calls, notes member interest
+    \item \textbf{Compare:} Member-informed vs provider-only engagement
+  \end{itemize}
+\end{frame}
+
+\transitionslide{Behavioral Science}{Nudge Insights in Action}
+
+\begin{frame}{Behavioral Science and Script-Based Insights}
+  \begin{itemize}
+    \item \textbf{Commitment nudge:} Ask about next provider visit
+    \item \textbf{Follow-through:} Pharmacist offers to call provider
+    \item \textbf{Social proof:} "Many with diabetes take statins"
+    \item \textbf{Framing:} "Statins work behind the scenes"
+    \item \textbf{Choice architecture:} Specific next steps
+    \item \textbf{Trust:} "Provider is the expert"
+    \item \textbf{Reassurance:} Manageable side effects, covered benefit
+  \end{itemize}
+  \begin{itemize}
+    \item \textbf{Script examples:}
+      \begin{itemize}
+        \item "Do you think you'd want to learn more about statins?"
+        \item "Do I have your permission to call your provider?"
+        \item "I can let them know we spoke and you're interested"
+      \end{itemize}
+    \item \textbf{Barrier responses:} Cost, side effects, "I feel fine," distrust
+    \item \textbf{Impact:} Turns gap into concrete conversation
+  \end{itemize}
+\end{frame}
+
+\transitionslide{Logic Model}{Inputs to Outcomes}
+
+\begin{frame}{Logic Model for the New Intervention}
+  \begin{itemize}
+    \item \textbf{Inputs:} Pharmacy Team, Nudge Unit, Analytics, MHK, scripts
+    \item \textbf{Activities:} Member calls, commitments, provider follow-ups
+    \item \textbf{Outputs:} Attempts, reaches, engagements, contacts, faxes
+    \item \textbf{Outcomes:} Awareness, discussions, prescriptions, gap closure
+    \item \textbf{Measures:} Rates for attempt/reach/engagement/refusal
+  \end{itemize}
+\end{frame}
+
+\transitionslide{Study Design}{Rigorous Testing Approach}
+
+\begin{frame}{Study Design Choices}
+  \begin{itemize}
+    \item \textbf{Experiment:} Randomized Member-First vs Provider-Only
+    \item \textbf{Assignment:} 50/50 split
+    \item \textbf{Stratified:} By plan type (HMO/PPO)
+    \item \textbf{Randomization:} Initial batch + weekly
+    \item \textbf{Analysis:} Intent-to-treat
+    \item \textbf{Power:} ~1,000 members, detect meaningful lift
+    \item \textbf{Emphasis:} Learning over proving superiority
+  \end{itemize}
+\end{frame}
+
+\transitionslide{Why This Test Matters}{Collaboration and Learning}
+
+\begin{frame}{Why This Test is Valuable}
+  \begin{itemize}
+    \item \textbf{Collaboration:} Pharmacy + Nudge + Analytics Teams
+    \item \textbf{Testing matters:} Evidence over guesswork
+    \item \textbf{Win is learning:} Better outreach insights
+    \item \textbf{Payoff:} Improved care, STARS, smarter investment
+  \end{itemize}
+\end{frame}
+
+\begin{frame}[plain]
+  \begin{beamercolorbox}[center,wd=\paperwidth,ht=\paperheight]{structure}
+    \centering
+    \vspace{3cm}
+    {\Huge\bfseries Testing is the Success}
+    \vspace{1cm}
+    {\Large Learning drives better SUPD outreach}
+  \end{beamercolorbox}
+\end{frame}
+
+\end{document}
